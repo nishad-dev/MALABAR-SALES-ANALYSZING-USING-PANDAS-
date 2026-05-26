@@ -1,5 +1,5 @@
 # MALABAR-SALES-ANALYSZING-USING-PANDAS
-# 📊 Sales Data Analysis Using Python & Pandas
+#  Sales Data Analysis Using Python & Pandas
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-Data%20Analysis-blue?style=for-the-badge">
@@ -9,7 +9,7 @@
 
 ---
 
-# 📌 Project Overview
+#  Project Overview
 
 This project focuses on performing **Sales Data Analysis** using Python and Pandas in Google Colab.  
 
@@ -28,19 +28,19 @@ The main goal is to analyze sales performance and extract meaningful insights fr
 
 ---
 
-# 🎯 Project Objectives
+#  Project Objectives
 
-✅ Import and preprocess sales data  
-✅ Perform data cleaning and transformation  
-✅ Analyze sales trends and business performance  
-✅ Generate customer and product insights  
-✅ Perform grouping and aggregation analysis  
-✅ Create pivot tables for reporting  
-✅ Export cleaned data for future use  
+- Import and preprocess sales data  
+- Perform data cleaning and transformation  
+- Analyze sales trends and business performance  
+- Generate customer and product insights  
+- Perform grouping and aggregation analysis  
+- Create pivot tables for reporting  
+- Export cleaned data for future use  
 
 ---
 
-# 🛠️ Technologies Used
+# Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -51,7 +51,7 @@ The main goal is to analyze sales performance and extract meaningful insights fr
 
 ---
 
-# 📂 Dataset Features
+# Dataset Features
 
 The dataset contains:
 
@@ -66,7 +66,7 @@ The dataset contains:
 
 ---
 
-# 🧹 Data Cleaning & Preprocessing
+# Data Cleaning & Preprocessing
 
 The following preprocessing steps were performed:
 
@@ -79,20 +79,20 @@ The following preprocessing steps were performed:
 
 ---
 
-# 📊 Exploratory Data Analysis (EDA)
+# Exploratory Data Analysis (EDA)
 
 Performed analysis on:
 
-✨ City-wise Sales  
-✨ Product-wise Sales  
-✨ Monthly Sales Trends  
-✨ Category Performance  
-✨ Customer Purchase Analysis  
-✨ Discount Impact Analysis  
+- City-wise Sales  
+- Product-wise Sales  
+- Monthly Sales Trends  
+- Category Performance  
+- Customer Purchase Analysis  
+- Discount Impact Analysis  
 
 ---
 
-# 📈 Key Operations Performed
+# Key Operations Performed
 
 ## Data Inspection
 
@@ -105,7 +105,7 @@ data.describe()
 
 ---
 
-# 🔍 Null & Duplicate Analysis
+# Null & Duplicate Analysis
 
 ```python
 data.isnull().sum()
@@ -114,7 +114,7 @@ data.duplicated().sum()
 
 ---
 
-# 📅 Date Transformation
+# Date Transformation
 
 ```python
 data["Order_Date"]=pd.to_datetime(data["Order_Date"])
@@ -123,7 +123,7 @@ data["Order_Month"]=data["Order_Date"].dt.month_name()
 
 ---
 
-# 📊 GroupBy Analysis
+# GroupBy Analysis
 
 ```python
 data.groupby("City")["Total_Amount"].sum()
@@ -139,7 +139,7 @@ data.groupby("Order_Month")["Total_Amount"].sum()
 
 ---
 
-# 📌 Pivot Table Analysis
+# Pivot Table Analysis
 
 ```python
 pd.pivot_table(
@@ -153,17 +153,17 @@ pd.pivot_table(
 
 ---
 
-# 💡 Business Insights Generated
+# Business Insights Generated
 
-📌 Identified top-performing cities  
-📌 Analyzed highest-selling products  
-📌 Evaluated monthly sales performance  
-📌 Tracked customer purchasing trends  
-📌 Measured category-wise sales contribution  
+- Identified top-performing cities  
+- Analyzed highest-selling products  
+- Evaluated monthly sales performance  
+- Tracked customer purchasing trends  
+- Measured category-wise sales contribution  
 
 ---
 
-# 📁 Exporting Cleaned Dataset
+# Exporting Cleaned Dataset
 
 ```python
 data.to_csv("cleaned_sales_data.csv", index=False)
@@ -171,7 +171,7 @@ data.to_csv("cleaned_sales_data.csv", index=False)
 
 ---
 
-# 🚀 Project Workflow
+# Project Workflow
 
 ```mermaid
 graph LR
@@ -185,7 +185,7 @@ F --> G[Export Cleaned Data]
 
 ---
 
-# 📁 Project Structure
+# Project Structure
 
 ```bash
 Sales-Data-Analysis/
@@ -199,7 +199,7 @@ Sales-Data-Analysis/
 
 ---
 
-# 💡 Skills Demonstrated
+# Skills Demonstrated
 
 - Data Cleaning
 - Exploratory Data Analysis (EDA)
@@ -212,7 +212,7 @@ Sales-Data-Analysis/
 
 ---
 
-# 🔥 Future Improvements
+#  Future Improvements
 
 - Add interactive visualizations
 - Build Power BI dashboard
@@ -221,17 +221,15 @@ Sales-Data-Analysis/
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 ## Muhammed Nishad PM
 
-💼 Aspiring Data Analyst  
-📊 Python | SQL | Power BI | Excel  
+> Aspiring Data Analyst  
+> Python | SQL | Power BI | Excel  
 
 ---
 
-# ⭐ Support
 
-If you found this project useful, give it a ⭐ on GitHub!
 
 ---
